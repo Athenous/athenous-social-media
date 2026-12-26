@@ -1,4 +1,4 @@
-# Athenous for Social Media
+# Social Media Planner - Athenous
 
 Social media work: weekly calendar, post adaptation, repurposing, post review and comment replies. Paste your notes, posts and exports and get a short answer first, then the evidence behind it. No account is needed.
 
