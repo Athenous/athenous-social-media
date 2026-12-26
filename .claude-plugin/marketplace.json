@@ -1,0 +1,16 @@
+{
+  "name": "athenous-social-media",
+  "owner": {
+    "name": "Athenous"
+  },
+  "metadata": {
+    "description": "Social media work: weekly calendar, post adaptation, repurposing, post review and comment replies."
+  },
+  "plugins": [
+    {
+      "name": "athenous-social-media",
+      "source": "./",
+      "description": "Social media work: weekly calendar, post adaptation, repurposing, post review and comment replies. Works on the notes, posts and exports you paste, with no account. Optional: connect Athenous to read your posts and their results."
+    }
+  ]
+}

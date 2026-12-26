@@ -1,0 +1,25 @@
+{
+  "name": "athenous-social-media",
+  "displayName": "Athenous for Social Media",
+  "version": "1.0.0",
+  "description": "Social media work: weekly calendar, post adaptation, repurposing, post review and comment replies. Works on the notes, posts and exports you paste, with no account. Optional: connect Athenous to read your posts and their results.",
+  "author": {
+    "name": "Athenous",
+    "url": "https://athenous.io"
+  },
+  "homepage": "https://athenous.io/skills/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-social-media",
+  "documentationUrl": "https://github.com/Athenous/athenous-social-media#readme",
+  "supportUrl": "https://athenous.io/contact/",
+  "privacyPolicyUrl": "https://athenous.io/privacy-policy/",
+  "termsOfServiceUrl": "https://athenous.io/terms-of-service/",
+  "repository": "https://github.com/Athenous/athenous-social-media",
+  "license": "CC-BY-4.0",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "social-media",
+    "content-calendar",
+    "post-ideas",
+    "content-repurposing",
+    "community-management"
+  ]
+}
