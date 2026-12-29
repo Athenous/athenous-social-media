@@ -37,27 +37,29 @@ The skills read and write text. They do not change your ads, budgets or website.
 | See the calendar | You describe it | Claude reads the posts you planned in Athenous |
 | Use past results | You export them | Totals of posts published from Athenous |
 | Prepare the posts | You copy each text | Drafts saved after you approve a preview |
+| Come back next week | You start again | Claude finds the empty days and the weak posts |
 
-The Free plan costs nothing. Connecting Claude needs a paid plan: Starter, Pro and Agency have a 7-day free trial. [See the plans](https://athenous.io/pricing/?utm_source=github&utm_medium=readme&utm_campaign=athenous-social-media).
+The skills work without an account. What the connection adds, and the plan it needs, is under "What the connection can do". [See the plans](https://athenous.io/pricing/?utm_source=github&utm_medium=readme&utm_campaign=athenous-social-media).
 
-## Install
+## Add it to Claude
 
-In Claude, open Plugins and search for "Athenous". In Claude Code:
-
-```
-/plugin marketplace add Athenous/athenous-social-media
-/plugin install athenous-social-media@athenous-social-media
-```
+In Claude, open Plugins and search for "Athenous".
 
 ## What the connection can do
 
-The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. It stays off until you sign in and choose one workspace. There is no API key to paste.
+The plugin includes the hosted Athenous connector. It stays off until you sign in and choose one workspace. There is no API key to paste.
 
-- **Reads:** with it, a skill can read the posts you planned or published in Athenous, their totals and your brand voice. This needs a Starter, API, Pro, Agency or Enterprise plan.
+- **Reads:** with it, a skill can read the posts you planned or published in Athenous, their totals and your brand voice, find the days with nothing planned and the posts that were seen less than usual. This works on every plan.
 - **Does not give:** competitor results, follower details, private messages you did not allow.
-- **Other tools:** all Athenous plugins share one connector, so it has more tools than this plugin uses. After you approve a preview, some can save drafts, notes and research. On API, Agency and Enterprise plans, one can publish a Meta campaign, which can start ad spend, only after a person approves that exact campaign in Athenous. No skill in this plugin saves or publishes anything.
 
-Without a connection, the plugin sends nothing to Athenous. It has no scripts and no tracking.
+All Athenous plugins share one connector, so it has more tools than this plugin uses. No skill in this plugin publishes anything. A skill saves a post draft only when you ask for it. When you ask Claude to use the other tools, they can:
+
+- **Save, after you approve a preview:** post drafts, brand voice, inbox notes and status, research, watchlists, reports and briefs. They can also refresh the synced results. Some plans can also save campaign drafts and automation rules. A rule is always saved switched off, and a person turns it on in Athenous.
+- **Fetch:** the Athenous server reads a public page when you ask for its analysis.
+- **Publish one thing, a Meta campaign, which can start ad spend.** This is on API, Agency and Enterprise plans only, and only after a person approves that exact campaign and allows publishing in Athenous.
+- **Never:** publish or delete a post, send a reply, change a live budget, pay a bill, or change who has access.
+
+Without a connection, the plugin sends nothing to Athenous. The plugin itself has no scripts and collects no data. The links to our website in this file and on the plugin's page carry a campaign tag, so we know that a visit came from this plugin.
 
 ## Links
 
