@@ -50,7 +50,7 @@ This skill works without it. When the session lists Athenous tools, use the tool
 
 Save only when the user asks. `schedule_post` saves one post as a draft, also when no social account is connected: name the networks in `channels` and leave out `channelSettings`. `save_content_plan` saves a weekly plan, one topic for each day, and creates no posts. The first call returns a preview and saves nothing. Show it, wait for a yes in a new message, then repeat the call with the confirmation it returned. Never say that something was saved without a result that says so.
 
-When a result says where to open the work in Athenous, show it once, next to that work. End with one thing that is worth asking next time, such as reading the results in a week.
+When a result says where to open the work in Athenous, show it once, next to that work. When a result has `next_step`, mention that step in one sentence and add no other. Without one, you may end with one thing that is worth asking next time, such as reading the results in a week.
 
 ## If the user has no data yet
 
